@@ -274,7 +274,12 @@
       {% if entry.inspirehep_id %}
         {% assign entry_has_inspirehep_badge = true %}
       {% endif %}
-      {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge or entry_has_inspirehep_badge %}
+      {% assign entry_github_repo = nil %}
+      {% if entry.code contains 'github.com/' and entry.hide_stars != 'true' %}
+        {% assign entry_github_repo = entry.code | split: 'github.com/' | last | split: '?' | first | split: '#' | first | split: '/' %}
+        {% assign entry_github_repo = entry_github_repo[0] | append: '/' | append: entry_github_repo[1] %}
+      {% endif %}
+      {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge or entry_has_inspirehep_badge or entry_github_repo %}
         <div class="badges">
           {% if site.enable_publication_badges.altmetric and entry_has_altmetric_badge %}
             <span
@@ -332,6 +337,14 @@
               <img
                 src="https://img.shields.io/badge/inspire-{% inspirehep_citations entry.inspirehep_id %}-001628?logo=inspire&logoColor=001628&labelColor=beige"
                 alt="{% inspirehep_citations entry.inspirehep_id %} InspireHEP citations"
+              >
+            </a>
+          {% endif %}
+          {% if entry_github_repo %}
+            <a href="https://github.com/{{ entry_github_repo }}" aria-label="GitHub stars" role="button">
+              <img
+                src="https://img.shields.io/github/stars/{{ entry_github_repo }}?style=flat&logo=github&logoColor=24292f&label=stars&labelColor=beige&color=24292f"
+                alt="GitHub stars for {{ entry_github_repo }}"
               >
             </a>
           {% endif %}

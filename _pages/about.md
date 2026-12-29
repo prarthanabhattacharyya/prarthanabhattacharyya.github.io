@@ -26,7 +26,7 @@ latest_posts:
 
 I make AI systems cheap, fast and safe enough to deploy in the real world. My work sits between research and production: building models, the evaluations that show whether they work, and the safety controls that keep them accountable once they're live.
 
-I've done this across three domains: perception and motion forecasting for autonomous vehicles (Ph.D., [University of Waterloo](https://uwaterloo.ca/); internships at Apple and Amazon), always-on gesture recognition for smart glasses at Ultraleap (ECCV 2024 Best Paper, demoed at AWE-USA and CES), and AI tutoring used in schools across the US, UK and India, where I'm currently at [Eedi](https://eedi.com). My research has been cited 500+ times, and I'm a [UK Global Talent](https://www.gov.uk/global-talent) awardee.
+I've done this across three domains: perception and motion forecasting for autonomous vehicles (Ph.D., [University of Waterloo](https://uwaterloo.ca/); internships at Apple and Amazon), always-on gesture recognition for smart glasses at Ultraleap (ECCV 2024 Best Paper, demoed at AWE-USA and CES), and AI tutoring used in schools across the US, UK and India, where I'm currently at [Eedi](https://eedi.com). My research has been cited 500+ times and my open-source code has 400+ GitHub stars. I'm a [UK Global Talent](https://www.gov.uk/global-talent) awardee.
 
 **What I work on**
 

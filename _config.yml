@@ -309,6 +309,7 @@ filtered_bibtex_keywords:
   [
     abbr,
     abstract,
+    hide_stars,
     additional_info,
     altmetric,
     annotation,

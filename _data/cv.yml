@@ -13,16 +13,20 @@
 - title: Experience
   type: time_table
   contents:
-    - title: Machine Learning Engineer
+    - title: Member of Technical Staff
       institution: <a href="https://eedi.com">Eedi</a>, London, UK
       year: 2025 - Present
       description:
-        - Developing and deploying ML and Gen-AI solutions for education technology across UK schools.
-        - Researched and implemented uncertainty quantification and misconception diagnosis from dialog in Eedi's online maths-tutoring platform. Enables targeted interventions for at-risk students.
-        - Evaluated and benchmarked general-purpose LLMs against domain-specific models to optimize production deployment for scalability, accuracy, speed, and cost.
-        - Refactored Knowledge Tracing (KT) pipeline, reducing code by 31% and implementation time by 80%.
-        - Deployed a generative next-question selector for dynamic quizzes in pilot schools. Productionized on Azure using LitServe, Terraform, and GitHub Actions.
-        - Led internal workshop on Generative AI for Education and LearnLM, building team capability in LLM applications.
+        - Working across research and production in Eedi's core ML team on ML systems used by schools across the US, UK and India. Published three peer-reviewed papers (L@S, EDM, iRAISE).
+        - Delivered AToMS, real-time safety and content moderation for Eedi's AI maths tutor, which moderated ~890k messages in its first four months.
+        - Increased moderation throughput ~110x and cut latency 4x by replacing LLM judges with tuned decision models and scaling out.
+        - Reduced judge cost by 70% by benchmarking model tiers on accuracy and latency.
+        - Built the evaluation and debugging harness for the safety judges, retuned them on production errors, and red-teamed the prompt-injection defences.
+        - Led AI tutor optimisation for the Rajasthan RCT, from product requirements to moderator-reviewed release. Cut cost per conversation by 57% using DSPy optimisation against the safety and moderation judges.
+        - Showed specialised knowledge-tracing models beat LLMs on accuracy, latency and cost, shaping Eedi's deployed architecture (EDM 2026).
+        - Outperformed larger closed-source models at misconception diagnosis by fine-tuning a 7B LLM with a generate-retrieve-rerank pipeline (L@S 2026).
+        - Scoped AI/ML solutions for the DfE, partner deployments (St Vincent and the Grenadines, Honduras, Rajasthan) and client proposals. Turned requirements such as localisation, throughput, accuracy, data residency, data retention and human-on-the-loop review into technical approaches, delivery phases and timelines.
+        - Deployed a VAE next-best-question recommender on Azure (LitServe, Terraform, GitHub Actions) and resolved its production memory-scaling issues.
 
     - title: Senior Machine Learning Engineer
       institution: <a href="https://www.ultraleap.com">Ultraleap</a>, Bristol, UK
@@ -54,14 +58,16 @@
 - title: Skills
   type: map
   contents:
+    - name: LLMs & Evaluation
+      value: LLM evaluation, LLM-as-a-judge, guardrails and content moderation, red-teaming, DSPy, LoRA/QLoRA fine-tuning, RAG
     - name: Deep Learning Frameworks
       value: PyTorch, TensorFlow, Keras, Transformers, Vision Transformers
     - name: MLOps Platforms
       value: AWS, Azure, MLFlow, ClearML, LitServe, Terraform, GitHub Actions, CI/CD
     - name: Specializations
-      value: 3D Computer Vision, Self-Supervised Learning, Graph Neural Networks, Event-Based Vision, Knowledge Tracing, Gesture Recognition
+      value: Inference Optimisation, Uncertainty Estimation, 3D Computer Vision, Self-Supervised Learning, Graph Neural Networks, Event-Based Vision, Knowledge Tracing, Gesture Recognition
     - name: Domains
-      value: Generative AI, Edge ML, Autonomous Driving, Educational Technology
+      value: Production AI Safety, Generative AI, Educational Technology, Edge ML, Autonomous Driving
     - name: Programming
       value: Python, Git
 
@@ -101,6 +107,8 @@
   contents:
     - year:
       items:
+        - "Workshop Organizer, PEAF 2026 (Festival of Learning, Seoul)"
+        - "Spotlight, iRAISE 2026 Workshop"
         - "CES 2025 - Public demonstration of hand gesture recognition system on smartglasses"
         - "Best Paper Award, ECCV 2024 Workshop on Smart Eyewear"
         - "AWE USA 2024 - Public demonstration of micro-gesture detection (featured by CNET)"
