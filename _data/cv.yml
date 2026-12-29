@@ -15,9 +15,9 @@
       institution: <a href="https://eedi.com">Eedi</a>, London, UK
       year: 2025 - Present
       description:
-        - Delivered AToMS, real-time safety and content moderation for Eedi's AI maths tutor (~890k messages moderated in its first four months). Increased throughput ~110x and cut latency 4x by replacing LLM judges with tuned decision models, and cut judge cost by 70% by benchmarking model tiers.
+        - Delivered AToMS, real-time safety and content moderation for Eedi's AI maths tutor (<b>~890k messages</b> moderated in its first four months). Increased throughput <b>~110x</b> and cut latency <b>4x</b> by replacing LLM judges with tuned decision models, and cut judge cost by <b>70%</b> by benchmarking model tiers.
         - Built the evaluation and debugging harness for the safety judges, retuned them on production errors, and red-teamed the prompt-injection defences.
-        - Led AI tutor optimisation for the Rajasthan RCT, from product requirements to moderator-reviewed release. Cut cost per conversation by 57% using DSPy optimisation against the safety and moderation judges.
+        - Led AI tutor optimisation for the Rajasthan RCT, from product requirements to moderator-reviewed release. Cut cost per conversation by <b>57%</b> using DSPy optimisation against the safety and moderation judges.
         - Showed specialised knowledge-tracing models beat LLMs on accuracy, latency and cost, shaping Eedi's deployed architecture (EDM 2026).
         - Outperformed larger closed-source models at misconception diagnosis by fine-tuning a 7B LLM with a generate-retrieve-rerank pipeline (L@S 2026).
         - Scoped AI/ML solutions for the DfE and partner deployments in St Vincent and the Grenadines, Honduras and Rajasthan, turning requirements such as localisation, data residency and human-on-the-loop review into technical approaches and delivery plans.
@@ -26,10 +26,10 @@
       institution: <a href="https://www.ultraleap.com">Ultraleap</a>, Bristol, UK
       year: 2023 - 2025
       description:
-        - Developed ultra-low-power gesture control for smart glasses, achieving a 20% accuracy improvement (F1>80%) with 25x lower power (CES 2025, public launch).
+        - Developed ultra-low-power gesture control for smart glasses, achieving a <b>20% accuracy improvement</b> (F1>80%) with <b>25x lower power</b> (CES 2025, public launch).
         - Built real-time micro-gesture detection for smart eyewear, demonstrated at AWE USA 2024 and featured by CNET (Best Paper, ECCV 2024 Smart Eyewear Workshop).
         - Led development of a hand-tracking foundation model, redesigning the core architecture within 4 months for better temporal modelling and 3D spatial accuracy.
-        - Improved IR pinch-tracking accuracy by 50%+ through dataset curation and fixing pose-class imbalances.
+        - Improved IR pinch-tracking accuracy by <b>50%+</b> through dataset curation and fixing pose-class imbalances.
 
     - title: Machine Learning Researcher (Mitacs PhD Fellowship)
       institution: <a href="https://gatik.ai">Gatik</a>, Toronto, Canada
@@ -41,26 +41,13 @@
       institution: <a href="https://machinelearning.apple.com">Apple</a>, Toronto, Canada
       year: Summer 2022
       description:
-        - Implemented self-supervised learning for Vision Transformers, improving Visual Lookup classification accuracy by 4-6%.
+        - Implemented self-supervised learning for Vision Transformers, improving Visual Lookup classification accuracy by <b>4-6%</b>.
 
     - title: Applied Scientist II Intern
       institution: <a href="https://www.amazon.science">Amazon Science</a>, Vancouver, Canada
       year: Summer 2021
       description:
-        - Developed a self-supervised transformer for logo recognition, achieving a 4-11% improvement over SOTA (ICASSP 2022).
-
-- title: Selected Publications
-  type: list
-  contents:
-    - '<b>P. Bhattacharyya</b>*, J. Mitton*, R. Abboud, S. Woodhead. <a href="https://arxiv.org/abs/2603.02830">Faster, Cheaper, More Accurate: Specialised Knowledge Tracing Models Outperform LLMs.</a> <i>EDM 2026 (Poster).</i>'
-    - 'J. Mitton*, <b>P. Bhattacharyya</b>*, D. Smith, T. Christie, R. Abboud, S. Woodhead. <a href="https://arxiv.org/abs/2602.02414">Misconception Diagnosis From Student-Tutor Dialogue: Generate, Retrieve, Rerank.</a> <i>ACM Learning @ Scale (L@S) 2026.</i>'
-    - 'J. Mitton*, <b>P. Bhattacharyya</b>*, R. Abboud, S. Woodhead. <a href="https://proceedings.mlr.press/v339/mitton26a.html">Knowing When to Defer: Selective Prediction for Responsible Knowledge Tracing.</a> <i>iRAISE Workshop 2026 (Spotlight), PMLR 339.</i>'
-    - '<b>P. Bhattacharyya</b>*, J. Mitton*, R. Page*, O. Morgan*, O. Powell*, et al. <a href="https://arxiv.org/abs/2503.07825">Helios 2.0: A Robust, Ultra-Low Power Gesture Recognition System Optimised for Event-Sensor based Wearables.</a> <i>ECCV Workshops 2026.</i>'
-    - '<b>P. Bhattacharyya</b>*, J. Mitton*, R. Page*, et al. <a href="https://arxiv.org/abs/2407.05206">Helios: An Extremely Low Power Event-Based Gesture Recognition for Always-On Smart Eyewear.</a> <i>ECCV Workshops 2024 (Best Paper).</i>'
-    - '<b>P. Bhattacharyya</b>, C. Huang, K. Czarnecki. <a href="https://arxiv.org/abs/2206.14116">SSL-Lanes: Self-Supervised Learning for Motion Forecasting in Autonomous Driving.</a> <i>Conference on Robot Learning (CoRL) 2022.</i>'
-    - '<b>P. Bhattacharyya</b>, C. Huang, K. Czarnecki. <a href="https://arxiv.org/abs/2101.02672">SA-Det3D: Self-Attention Based Context-Aware 3D Object Detection.</a> <i>ICCV Workshops 2021.</i>'
-    - 'E. Baser, V. Balasubramanian*, <b>P. Bhattacharyya</b>*, K. Czarnecki. <a href="https://arxiv.org/abs/1905.02843">FANTrack: 3D Multi-Object Tracking with Feature Association Network.</a> <i>IEEE Intelligent Vehicles Symposium (IV) 2019.</i>'
-    - '<small>* equal contribution. Full list at <a href="https://prarthanabhattacharyya.github.io/publications/">prarthanabhattacharyya.github.io/publications</a>.</small>'
+        - Developed a self-supervised transformer for logo recognition, achieving a <b>4-11% improvement</b> over SOTA (ICASSP 2022).
 
 - title: Skills
   type: map

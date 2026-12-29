@@ -1,0 +1,311 @@
+---
+layout: none
+permalink: /cv-print/
+sitemap: false
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <title>Prarthana Bhattacharyya, CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      /* Print-first CV, built from _data/cv.yml. Print this page to PDF. */
+      @page {
+        size: A4;
+        margin: 13mm 14mm 12mm 14mm;
+      }
+      :root {
+        --ink: #16181d;
+        --muted: #4b5563;
+        --accent: #1d4ed8;
+        --rule: #d1d5db;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #fff;
+        color: var(--ink);
+        font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+        font-size: 10pt;
+        line-height: 1.33;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body {
+        max-width: 182mm;
+        margin: 0 auto;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: underline;
+        text-decoration-color: rgba(29, 78, 216, 0.35);
+        text-underline-offset: 2px;
+      }
+      b,
+      strong {
+        font-weight: 600;
+        color: #000;
+      }
+
+      /* Header */
+      header {
+        margin-bottom: 9pt;
+      }
+      h1 {
+        font-size: 25pt;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        margin: 0;
+        line-height: 1.1;
+      }
+      .headline {
+        font-size: 12pt;
+        font-weight: 500;
+        color: var(--accent);
+        margin-top: 3pt;
+      }
+      .contact {
+        font-size: 9pt;
+        color: var(--muted);
+        margin-top: 3pt;
+      }
+      .contact span + span::before {
+        content: "|";
+        margin: 0 5pt;
+        color: var(--rule);
+      }
+      .summary {
+        margin-top: 8pt;
+        font-size: 10.5pt;
+        line-height: 1.45;
+      }
+
+      /* Sections */
+      section {
+        margin-top: 9pt;
+      }
+      h2 {
+        font-size: 10pt;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin: 0 0 5pt 0;
+        padding-bottom: 3pt;
+        border-bottom: 1.2px solid var(--accent);
+        break-after: avoid;
+      }
+
+      /* Roles */
+      .role {
+        margin-bottom: 6pt;
+        break-inside: avoid;
+      }
+      .role-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 10pt;
+      }
+      .role-title {
+        font-size: 11pt;
+        font-weight: 600;
+      }
+      .role-org {
+        font-weight: 500;
+        color: var(--muted);
+      }
+      .role-org a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .dates {
+        font-size: 9.5pt;
+        font-weight: 500;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+      ul {
+        margin: 3pt 0 0 0;
+        padding-left: 13pt;
+      }
+      li {
+        margin: 0 0 2pt 0;
+      }
+      li::marker {
+        color: var(--accent);
+      }
+
+      /* Publications */
+      .pubs li {
+        font-size: 9.5pt;
+        margin-bottom: 3pt;
+        break-inside: avoid;
+      }
+      .pubs li i {
+        color: var(--muted);
+      }
+      .pubs .note {
+        list-style: none;
+        margin-left: -13pt;
+        color: var(--muted);
+        font-size: 8.5pt;
+      }
+
+      /* Skills */
+      .skills {
+        display: grid;
+        grid-template-columns: 34mm 1fr;
+        row-gap: 3pt;
+        column-gap: 8pt;
+      }
+      .skills dt {
+        font-weight: 600;
+      }
+      .skills dd {
+        margin: 0;
+      }
+
+      /* Education */
+      .edu {
+        margin-bottom: 5pt;
+        break-inside: avoid;
+      }
+      .edu p {
+        margin: 1pt 0 0 0;
+        font-size: 9.5pt;
+        color: var(--muted);
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1.35fr 1fr;
+        column-gap: 14pt;
+      }
+      .two-col ul {
+        margin-top: 0;
+      }
+
+      @media screen {
+        body {
+          padding: 14mm;
+          max-width: 210mm;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Prarthana Bhattacharyya</h1>
+      <div class="headline">ML Researcher and Engineer, London, UK</div>
+      <div class="contact">
+        <span><a href="https://prarthanabhattacharyya.github.io">prarthanabhattacharyya.github.io</a></span>
+        <span><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">linkedin.com/in/{{ site.data.socials.linkedin_username }}</a></span>
+      </div>
+      <div class="contact">UK Global Talent, unrestricted right to work in the UK</div>
+      <div class="summary">
+        I make AI systems <b>faster, cheaper, more accurate and safe</b> enough to deploy in the real world. 7+ years across autonomous driving, wearable AI and education, from peer-reviewed research (<b>500+ citations</b>, ECCV 2024 workshop Best Paper, <b>400+ GitHub stars</b>) to production systems used in schools across the US, UK and India.
+      </div>
+    </header>
+
+    {% assign honors = nil %}
+    {% assign service = nil %}
+    {% for entry in site.data.cv %}
+      {% if entry.title == 'Honors and Awards' %}{% assign honors = entry %}{% endif %}
+      {% if entry.title == 'Service' %}{% assign service = entry %}{% endif %}
+    {% endfor %}
+
+    {% for entry in site.data.cv %}
+      {% if entry.title == 'Experience' %}
+        <section>
+          <h2>Experience</h2>
+          {% for role in entry.contents %}
+            <div class="role">
+              <div class="role-head">
+                <div>
+                  <span class="role-title">{{ role.title }}</span>,
+                  <span class="role-org">{{ role.institution }}</span>
+                </div>
+                <div class="dates">{{ role.year }}</div>
+              </div>
+              {% if role.description %}
+                <ul>
+                  {% for d in role.description %}<li>{{ d }}</li>{% endfor %}
+                </ul>
+              {% endif %}
+            </div>
+          {% endfor %}
+        </section>
+        <section>
+          <h2>Selected Publications</h2>
+          <ul class="pubs">
+            {% for p in site.data.cv_publications %}
+              {% if p contains '<small>' %}
+                <li class="note">{{ p | remove: '<small>' | remove: '</small>' }}</li>
+              {% else %}
+                <li>{{ p }}</li>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </section>
+      {% elsif entry.title == 'Skills' %}
+        <section>
+          <h2>Skills</h2>
+          <dl class="skills">
+            {% for s in entry.contents %}
+              <dt>{{ s.name }}</dt>
+              <dd>{{ s.value }}</dd>
+            {% endfor %}
+          </dl>
+        </section>
+      {% elsif entry.title == 'Education' %}
+        <section>
+          <h2>Education</h2>
+          {% for e in entry.contents %}
+            <div class="edu">
+              <div class="role-head">
+                <div>
+                  <span class="role-title">{{ e.title }}</span>,
+                  <span class="role-org">{{ e.institution }}</span>
+                </div>
+                {% if e.year %}<div class="dates">{{ e.year }}</div>{% endif %}
+              </div>
+              {% if e.description %}<p>{{ e.description | join: ' ' }}</p>{% endif %}
+            </div>
+          {% endfor %}
+        </section>
+      {% endif %}
+    {% endfor %}
+
+    {% if honors or service %}
+      <section>
+        <div class="two-col">
+          {% if honors %}
+            <div>
+              <h2>Honors and Awards</h2>
+              <ul>
+                {% for i in honors.contents[0].items %}<li>{{ i }}</li>{% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+          {% if service %}
+            <div>
+              <h2>Service</h2>
+              <ul>
+                {% for i in service.contents[0].items %}<li>{{ i }}</li>{% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+        </div>
+      </section>
+    {% endif %}
+  </body>
+</html>
