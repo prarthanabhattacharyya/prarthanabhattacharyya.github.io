@@ -274,12 +274,17 @@
       {% if entry.inspirehep_id %}
         {% assign entry_has_inspirehep_badge = true %}
       {% endif %}
-      {% assign entry_github_repo = nil %}
+      {% assign entry_github_repo = null %}
       {% if entry.code contains 'github.com/' and entry.hide_stars != 'true' %}
         {% assign entry_github_repo = entry.code | split: 'github.com/' | last | split: '?' | first | split: '#' | first | split: '/' %}
         {% assign entry_github_repo = entry_github_repo[0] | append: '/' | append: entry_github_repo[1] %}
       {% endif %}
-      {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge or entry_has_inspirehep_badge or entry_github_repo %}
+      {% if entry_has_altmetric_badge
+        or entry_has_dimensions_badge
+        or entry_has_google_scholar_badge
+        or entry_has_inspirehep_badge
+        or entry_github_repo
+      %}
         <div class="badges">
           {% if site.enable_publication_badges.altmetric and entry_has_altmetric_badge %}
             <span
@@ -371,7 +376,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 

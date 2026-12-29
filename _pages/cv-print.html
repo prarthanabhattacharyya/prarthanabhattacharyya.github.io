@@ -33,7 +33,7 @@ sitemap: false
         padding: 0;
         background: #fff;
         color: var(--ink);
-        font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+        font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
         font-size: 10pt;
         line-height: 1.33;
         -webkit-print-color-adjust: exact;
@@ -78,7 +78,7 @@ sitemap: false
         margin-top: 3pt;
       }
       .contact span + span::before {
-        content: "|";
+        content: '|';
         margin: 0 5pt;
         color: var(--rule);
       }
@@ -208,16 +208,22 @@ sitemap: false
       <div class="headline">ML Researcher and Engineer, London, UK</div>
       <div class="contact">
         <span><a href="https://prarthanabhattacharyya.github.io">prarthanabhattacharyya.github.io</a></span>
-        <span><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}">linkedin.com/in/{{ site.data.socials.linkedin_username }}</a></span>
+        <span
+          ><a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}"
+            >linkedin.com/in/{{ site.data.socials.linkedin_username -}}
+          </a></span
+        >
       </div>
       <div class="contact">UK Global Talent, unrestricted right to work in the UK</div>
       <div class="summary">
-        I make AI systems <b>faster, cheaper, more accurate and safe</b> enough to deploy in the real world. 7+ years across autonomous driving, wearable AI and education, from peer-reviewed research (<b>500+ citations</b>, ECCV 2024 workshop Best Paper, <b>400+ GitHub stars</b>) to production systems used in schools across the US, UK and India.
+        I make AI systems <b>faster, cheaper, more accurate and safe</b> enough to deploy in the real world. 7+ years across autonomous driving,
+        wearable AI and education, from peer-reviewed research (<b>500+ citations</b>, ECCV 2024 workshop Best Paper, <b>400+ GitHub stars</b>) to
+        production systems used in schools across the US, UK and India.
       </div>
     </header>
 
-    {% assign honors = nil %}
-    {% assign service = nil %}
+    {% assign honors = null %}
+    {% assign service = null %}
     {% for entry in site.data.cv %}
       {% if entry.title == 'Honors and Awards' %}{% assign honors = entry %}{% endif %}
       {% if entry.title == 'Service' %}{% assign service = entry %}{% endif %}
@@ -238,7 +244,9 @@ sitemap: false
               </div>
               {% if role.description %}
                 <ul>
-                  {% for d in role.description %}<li>{{ d }}</li>{% endfor %}
+                  {% for d in role.description %}
+                    <li>{{ d }}</li>
+                  {% endfor %}
                 </ul>
               {% endif %}
             </div>
@@ -276,9 +284,13 @@ sitemap: false
                   <span class="role-title">{{ e.title }}</span>,
                   <span class="role-org">{{ e.institution }}</span>
                 </div>
-                {% if e.year %}<div class="dates">{{ e.year }}</div>{% endif %}
+                {% if e.year %}
+                  <div class="dates">{{ e.year }}</div>
+                {% endif %}
               </div>
-              {% if e.description %}<p>{{ e.description | join: ' ' }}</p>{% endif %}
+              {% if e.description %}
+                <p>{{ e.description | join: ' ' }}</p>
+              {% endif %}
             </div>
           {% endfor %}
         </section>
@@ -292,7 +304,9 @@ sitemap: false
             <div>
               <h2>Honors and Awards</h2>
               <ul>
-                {% for i in honors.contents[0].items %}<li>{{ i }}</li>{% endfor %}
+                {% for i in honors.contents[0].items %}
+                  <li>{{ i }}</li>
+                {% endfor %}
               </ul>
             </div>
           {% endif %}
@@ -300,7 +314,9 @@ sitemap: false
             <div>
               <h2>Service</h2>
               <ul>
-                {% for i in service.contents[0].items %}<li>{{ i }}</li>{% endfor %}
+                {% for i in service.contents[0].items %}
+                  <li>{{ i }}</li>
+                {% endfor %}
               </ul>
             </div>
           {% endif %}
