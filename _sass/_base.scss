@@ -2,6 +2,12 @@
  * Styles for the base elements of the theme.
  ******************************************************************************/
 
+// Always reserve space for the vertical scrollbar so short pages (e.g. blog)
+// and long pages (e.g. cv) lay out the navbar at the same width.
+html {
+  scrollbar-gutter: stable;
+}
+
 // Typography
 
 p,
@@ -297,7 +303,11 @@ ul.task-list input[type="checkbox"] {
 
   .navbar-nav .nav-item.active > .nav-link {
     background-color: inherit;
-    font-weight: bolder;
+    // Faux-bold via text-shadow so the active tab keeps the same width and
+    // neighbouring tabs don't shift when switching pages.
+    text-shadow:
+      0.35px 0 0 currentColor,
+      -0.35px 0 0 currentColor;
     color: var(--global-theme-color);
 
     &:hover {
