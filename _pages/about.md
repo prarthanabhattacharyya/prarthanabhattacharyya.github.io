@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: ML Researcher at <a href='https://eedi.com'>Eedi</a>, London, UK.
+subtitle: ML Researcher/Engineer, London, UK. Making AI cheap, fast and safe in production.
 
 profile:
   align: right
@@ -24,22 +24,12 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a Machine Learning Research Engineer at Eedi, specializing in building practical ML solutions that bridge cutting-edge research and real-world applications. With 7+ years of experience spanning autonomous driving, wearable AI, and education technology, I focus on developing efficient, deployable models that solve complex problems.
+I make AI systems cheap, fast and safe enough to deploy in the real world. My work sits between research and production: building models, the evaluations that show whether they work, and the safety controls that keep them accountable once they're live.
 
-My research has been recognized with a Best Paper award at ECCV-2024 Smart Eyewear Workshop and cited 450+ times, with open-source contributions achieving 400+ GitHub stars. My work has been demonstrated at major industry events including AWE-USA and CES.
+I've done this across three domains: perception and motion forecasting for autonomous vehicles (Ph.D., [University of Waterloo](https://uwaterloo.ca/); internships at Apple and Amazon), always-on gesture recognition for smart glasses at Ultraleap (ECCV 2024 Best Paper, demoed at AWE-USA and CES), and AI tutoring used in schools across the US, UK and India, where I'm currently at [Eedi](https://eedi.com). My research has been cited 500+ times, and I'm a [UK Global Talent](https://www.gov.uk/global-talent) awardee.
 
-I'm a [UK Global Talent](https://www.gov.uk/global-talent) awardee and hold a Ph.D. in Electrical and Computer Engineering from the [University of Waterloo](https://uwaterloo.ca/) (Canada) and a Master's from the [University of Tokyo](https://www.u-tokyo.ac.jp/en/) (Japan). I speak English, Bengali and Hindi fluently, with [N2 certification](https://www.jlpt.jp/e/about/levelsummary.html) in Japanese proficiency.
+**What I work on**
 
-**Current Focus**
-
-At Eedi, I develop models that improve personalized learning at scale. My work combines educational and generative AI with practical MLOps to deliver measurable impact for students and educators.
-
-**Research Interests**
-
-- **Event-Based Vision & Wearables:** Pioneered ultra-low power gesture recognition systems for always-on smart eyewear, achieving state-of-the-art accuracy at only 6mW power consumption.
-- **Autonomous Driving:** Developed learning approaches for motion forecasting and 3D object detection, enabling robust perception in complex urban environments.
-- **Efficient ML:** Specializing in building high-performance models with practical constraints: low power, limited data, real-time deployment. My ML work has been shipped in production for AI music tutor applications.
-
-**Technical Expertise**
-
-Deep learning frameworks (PyTorch, TensorFlow, Keras), MLOps platforms (AWS, Azure, MLFlow, ClearML), 3D computer vision, self-supervised learning, graph neural networks, and event-based vision.
+- **Production AI safety:** safety and moderation judges that sit outside the model, red-teaming prompt-injection defences, human-on-the-loop review.
+- **Evaluation that tracks real outcomes:** measuring what matters in deployment, and knowing when a model should defer to a human.
+- **Efficient inference:** smaller, tuned models that beat larger LLMs on accuracy, latency and cost, from on-device ML to high-throughput serving.
