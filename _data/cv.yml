@@ -1,14 +1,10 @@
 - title: General Information
   type: map
   contents:
-    - name: Full Name
-      value: Prarthana Bhattacharyya
-#    - name: Date of Birth
-#      value: 14th March 1879
-    - name: Languages
-      value: English, Bengali, Hindi, Japanese
     - name: Work Authorization
-      value: <a href="https://www.gov.uk/global-talent">UK Global Talent</a>
+      value: <a href="https://www.gov.uk/global-talent">UK Global Talent</a>, unrestricted right to work in the UK
+    - name: Languages
+      value: English, Bengali, Hindi (fluent); Japanese (JLPT N2, business level)
 
 - title: Experience
   type: time_table
@@ -17,32 +13,28 @@
       institution: <a href="https://eedi.com">Eedi</a>, London, UK
       year: 2025 - Present
       description:
-        - Working across research and production in Eedi's core ML team on ML systems used by schools across the US, UK and India. Published three peer-reviewed papers (L@S, EDM, iRAISE).
-        - Delivered AToMS, real-time safety and content moderation for Eedi's AI maths tutor, which moderated ~890k messages in its first four months.
-        - Increased moderation throughput ~110x and cut latency 4x by replacing LLM judges with tuned decision models and scaling out.
-        - Reduced judge cost by 70% by benchmarking model tiers on accuracy and latency.
+        - Delivered AToMS, real-time safety and content moderation for Eedi's AI maths tutor (~890k messages moderated in its first four months). Increased throughput ~110x and cut latency 4x by replacing LLM judges with tuned decision models, and cut judge cost by 70% by benchmarking model tiers.
         - Built the evaluation and debugging harness for the safety judges, retuned them on production errors, and red-teamed the prompt-injection defences.
         - Led AI tutor optimisation for the Rajasthan RCT, from product requirements to moderator-reviewed release. Cut cost per conversation by 57% using DSPy optimisation against the safety and moderation judges.
         - Showed specialised knowledge-tracing models beat LLMs on accuracy, latency and cost, shaping Eedi's deployed architecture (EDM 2026).
         - Outperformed larger closed-source models at misconception diagnosis by fine-tuning a 7B LLM with a generate-retrieve-rerank pipeline (L@S 2026).
-        - Scoped AI/ML solutions for the DfE, partner deployments (St Vincent and the Grenadines, Honduras, Rajasthan) and client proposals. Turned requirements such as localisation, throughput, accuracy, data residency, data retention and human-on-the-loop review into technical approaches, delivery phases and timelines.
-        - Deployed a VAE next-best-question recommender on Azure (LitServe, Terraform, GitHub Actions) and resolved its production memory-scaling issues.
+        - Scoped AI/ML solutions for the DfE and partner deployments in St Vincent and the Grenadines, Honduras and Rajasthan, turning requirements such as localisation, data residency and human-on-the-loop review into technical approaches and delivery plans.
 
     - title: Senior Machine Learning Engineer
       institution: <a href="https://www.ultraleap.com">Ultraleap</a>, Bristol, UK
       year: 2023 - 2025
       description:
-        - Led hand tracking foundation model development for AI music tutors, redesigning core architecture within 4 months for improved temporal modeling and 3D spatial accuracy.
-        - Developed ultra-low-power gesture control for smart glasses achieving 20% accuracy improvement (F1>80%) with 25x power reduction (CES 2025, public launch).
-        - Built micro-gesture detection system for smart eyewear, demonstrated at AWE USA 2024 and featured by CNET (Best Paper, ECCV 2024 Smart Eyewear Workshop).
-        - Improved IR pinch-tracking accuracy by 50%+ through dataset curation and addressing pose-class imbalances.
+        - Developed ultra-low-power gesture control for smart glasses, achieving a 20% accuracy improvement (F1>80%) with 25x lower power (CES 2025, public launch).
+        - Built real-time micro-gesture detection for smart eyewear, demonstrated at AWE USA 2024 and featured by CNET (Best Paper, ECCV 2024 Smart Eyewear Workshop).
+        - Led development of a hand-tracking foundation model, redesigning the core architecture within 4 months for better temporal modelling and 3D spatial accuracy.
+        - Improved IR pinch-tracking accuracy by 50%+ through dataset curation and fixing pose-class imbalances.
 
-    - title: Machine Learning Researcher
+    - title: Machine Learning Researcher (Mitacs PhD Fellowship)
       institution: <a href="https://gatik.ai">Gatik</a>, Toronto, Canada
       year: 2021 - 2022
       description:
-        - Designed and implemented temporal motion forecasting solutions for autonomous driving (Mitacs PhD Fellowship).
-    
+        - Developed SSL-Lanes, self-supervised motion forecasting for autonomous driving with state-of-the-art accuracy at lower compute than transformer-based approaches (CoRL 2022, 120+ citations). Presented the work to Gatik, where it informed their internal deployment.
+
     - title: Machine Learning Engineer Intern
       institution: <a href="https://machinelearning.apple.com">Apple</a>, Toronto, Canada
       year: Summer 2022
@@ -53,23 +45,19 @@
       institution: <a href="https://www.amazon.science">Amazon Science</a>, Vancouver, Canada
       year: Summer 2021
       description:
-        - Developed self-supervised transformer for logo recognition, achieving 4-11% improvement over SOTA (ICASSP 2022).
+        - Developed a self-supervised transformer for logo recognition, achieving a 4-11% improvement over SOTA (ICASSP 2022).
 
 - title: Skills
   type: map
   contents:
     - name: LLMs & Evaluation
       value: LLM evaluation, LLM-as-a-judge, guardrails and content moderation, red-teaming, DSPy, LoRA/QLoRA fine-tuning, RAG
-    - name: Deep Learning Frameworks
-      value: PyTorch, TensorFlow, Keras, Transformers, Vision Transformers
-    - name: MLOps Platforms
-      value: AWS, Azure, MLFlow, ClearML, LitServe, Terraform, GitHub Actions, CI/CD
-    - name: Specializations
-      value: Inference Optimisation, Uncertainty Estimation, 3D Computer Vision, Self-Supervised Learning, Graph Neural Networks, Event-Based Vision, Knowledge Tracing, Gesture Recognition
+    - name: ML & Frameworks
+      value: PyTorch, Hugging Face Transformers, inference optimisation, uncertainty estimation, self-supervised learning, knowledge tracing
+    - name: MLOps & Cloud
+      value: AWS, Azure, LitServe, Terraform, GitHub Actions, MLflow, ClearML
     - name: Domains
-      value: Production AI Safety, Generative AI, Educational Technology, Edge ML, Autonomous Driving
-    - name: Programming
-      value: Python, Git
+      value: Production AI safety, education, edge and on-device ML, event-based vision, 3D computer vision, autonomous driving
 
 - title: Education
   type: time_table
@@ -78,44 +66,40 @@
       institution: <a href="https://uwaterloo.ca/">University of Waterloo</a>, Canada
       # year: 2018 - 2023
       description:
-        - Developed ML algorithms for 3D object detection, tracking and motion forecasting for autonomous vehicles. 3rd place at NeurIPS 2019 Argoverse competition.
-        - Research deployed on autonomous vehicles operating on public roads in Canada.
-        - Published at top-tier conferences and workshops (ECCV, ICCV, CoRL, IV) with 450+ citations and 400+ GitHub stars.
-        - Mentored five undergraduate and MS students on thesis projects in 3D computer vision, self-supervised learning, and temporal motion forecasting.
-    
+        - Developed ML for 3D object detection, tracking and motion forecasting for autonomous vehicles.
+        - Published at ECCV, ICCV, CoRL and IV workshops and conferences. 3rd place at the NeurIPS 2019 Argoverse competition.
+        - Mentored five undergraduate and MS students on thesis projects in 3D computer vision, self-supervised learning and motion forecasting.
+
     - title: Master of Science and Technology
       institution: <a href="https://www.u-tokyo.ac.jp/en/">University of Tokyo</a>, Japan
       # year: 2015 - 2017
       description:
-        - "Specialized in 3D scene understanding and sensor fusion for autonomous vehicles. Developed ML approach for traffic analysis at urban intersections validated with real-world Tokyo data (IEEE VTC). MEXT Scholarship recipient."
+        - "Specialised in 3D scene understanding and sensor fusion for autonomous vehicles. Developed an ML approach for traffic analysis at urban intersections, validated on real-world Tokyo data (IEEE VTC). MEXT Scholarship recipient."
 
     - title: Bachelor of Engineering
       institution: <a href="https://jadavpuruniversity.in/">Jadavpur University</a>, India
       # year: 2011 - 2015
       description:
-        - "Focused on digital image compression using machine learning and fuzzy clustering. Published research on vector quantization-based image compression at IEEE conference."
-
-#- title: Open Source Projects
-#  type: time_table
-#  contents:
-#    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-#      year: 2015-now
-#      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+        - "Focused on digital image compression using machine learning and fuzzy clustering. Published research on vector-quantisation-based image compression at an IEEE conference."
 
 - title: Honors and Awards
   type: time_table
   contents:
     - year:
       items:
-        - "Workshop Organizer, PEAF 2026 (Festival of Learning, Seoul)"
-        - "Spotlight, iRAISE 2026 Workshop"
-        - "CES 2025 - Public demonstration of hand gesture recognition system on smartglasses"
         - "Best Paper Award, Integrating Computer Vision in Smart Eyewear Workshop (at ECCV 2024)"
-        - "AWE USA 2024 - Public demonstration of micro-gesture detection (featured by CNET)"
-        - "Mitacs Accelerate Fellowship, Gatik AI (2021-2022)"
+        - "Spotlight, iRAISE 2026 Workshop"
         - "3rd Place, NeurIPS 2019 Argoverse 3D Tracking Competition"
+        - "Mitacs Accelerate Fellowship, Gatik AI (2021-2022)"
         - "Graduate Fellowships, University of Waterloo"
         - "MEXT Scholarship by the Japanese Government, for M.S. studies in Japan"
+
+- title: Service
+  type: time_table
+  contents:
+    - year:
+      items:
+        - "Workshop Organizer, PEAF 2026: First International Workshop on Pedagogical Evaluation of Automated Feedback (Festival of Learning, Seoul)"
 
 # - title: Academic Interests
 #   type: nested_list
