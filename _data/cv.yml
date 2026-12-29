@@ -34,7 +34,7 @@
       description:
         - Led hand tracking foundation model development for AI music tutors, redesigning core architecture within 4 months for improved temporal modeling and 3D spatial accuracy.
         - Developed ultra-low-power gesture control for smart glasses achieving 20% accuracy improvement (F1>80%) with 25x power reduction (CES 2025, public launch).
-        - Built micro-gesture detection system for smart eyewear, demonstrated at AWE USA 2024 and featured by CNET (Best Paper, ECCVW 2024).
+        - Built micro-gesture detection system for smart eyewear, demonstrated at AWE USA 2024 and featured by CNET (Best Paper, ECCV 2024 Smart Eyewear Workshop).
         - Improved IR pinch-tracking accuracy by 50%+ through dataset curation and addressing pose-class imbalances.
 
     - title: Machine Learning Researcher
@@ -110,7 +110,7 @@
         - "Workshop Organizer, PEAF 2026 (Festival of Learning, Seoul)"
         - "Spotlight, iRAISE 2026 Workshop"
         - "CES 2025 - Public demonstration of hand gesture recognition system on smartglasses"
-        - "Best Paper Award, ECCV 2024 Workshop on Smart Eyewear"
+        - "Best Paper Award, Integrating Computer Vision in Smart Eyewear Workshop (at ECCV 2024)"
         - "AWE USA 2024 - Public demonstration of micro-gesture detection (featured by CNET)"
         - "Mitacs Accelerate Fellowship, Gatik AI (2021-2022)"
         - "3rd Place, NeurIPS 2019 Argoverse 3D Tracking Competition"
