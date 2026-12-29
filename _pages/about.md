@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: ML Researcher/Engineer, London, UK. Making AI cheap, fast and safe in production.
+subtitle: ML Researcher and Engineer, London, UK
 
 profile:
   align: right
