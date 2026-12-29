@@ -4,7 +4,7 @@ permalink: /cv/
 title: cv
 nav: true
 nav_order: 1
-cv_pdf: # example_pdf.pdf # you can also use external links here or remove this line
+cv_pdf: Prarthana_Bhattacharyya_CV.pdf
 description:
 toc:
   sidebar: left

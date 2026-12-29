@@ -218,3 +218,122 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+// -----------------------------------------------------------------------------
+// Print / PDF export of the CV page
+// -----------------------------------------------------------------------------
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 14mm 14mm 14mm;
+  }
+
+  #navbar,
+  #toc-sidebar,
+  .progress-container,
+  footer,
+  .post-header a {
+    display: none !important;
+  }
+
+  body {
+    padding-top: 0 !important;
+    font-size: 10.5pt;
+    color: #000;
+  }
+
+  .container.mt-5 {
+    margin-top: 0 !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .container.mt-5 > .row > .col-sm-3 {
+    display: none !important;
+  }
+
+  .container.mt-5 > .row > .col-sm-9 {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+
+  .post-header .post-title {
+    font-size: 0 !important;
+    margin-bottom: 0.5rem;
+  }
+
+  .post-header .post-title::before {
+    content: "Prarthana Bhattacharyya";
+    font-size: 22pt;
+    display: block;
+  }
+
+  .post-header .post-title::after {
+    content: "ML Researcher and Engineer, London, UK  |  linkedin.com/in/prarthana-bhattacharyya";
+    font-size: 10pt;
+    display: block;
+    color: #444;
+    margin-top: 0.2rem;
+  }
+
+  .cv .card {
+    box-shadow: none !important;
+    border: none !important;
+    border-top: 1px solid #bbb !important;
+    border-radius: 0 !important;
+    padding: 0.5rem 0 0 0 !important;
+    margin-top: 0.6rem !important;
+    break-inside: auto;
+  }
+
+  .cv .card h3,
+  .cv .card .card-title {
+    font-size: 14pt;
+  }
+
+  .cv .list-group-item,
+  .cv table,
+  .cv .row {
+    break-inside: avoid;
+  }
+
+  .cv .col-md-2 {
+    flex: 0 0 16% !important;
+    max-width: 16% !important;
+  }
+
+  .cv .col-md-10 {
+    flex: 0 0 84% !important;
+    max-width: 84% !important;
+  }
+
+  .cv a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+
+  .cv .badge {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  // Compact spacing so the CV fits on two pages
+  .cv .list-group-item {
+    padding: 0.2rem 0.5rem !important;
+  }
+  .cv .card-title {
+    margin-bottom: 0.3rem !important;
+  }
+  .cv ul.items,
+  .cv .card-text ul {
+    margin-bottom: 0.1rem !important;
+  }
+  .cv h6,
+  .cv .title {
+    margin-bottom: 0.1rem !important;
+  }
+  .cv .table-cv td {
+    padding-top: 0.1rem !important;
+    padding-bottom: 0.1rem !important;
+  }
+}
